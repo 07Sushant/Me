@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -24,7 +25,9 @@
   <!-- Remix Icons -->
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
   <!-- Inter & JetBrains Mono Fallbacks -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
 
   <style>
     :root {
@@ -114,11 +117,9 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(
-        550px circle at var(--mouse-x, 50%) var(--mouse-y, 0%),
-        var(--sheen-color),
-        transparent 45%
-      );
+      background: radial-gradient(550px circle at var(--mouse-x, 50%) var(--mouse-y, 0%),
+          var(--sheen-color),
+          transparent 45%);
       opacity: 0;
       transition: opacity 0.4s ease;
       pointer-events: none;
@@ -146,17 +147,33 @@
       transform: translateY(-1px);
     }
 
-    .text-theme-primary { color: var(--text-primary); }
-    .text-theme-secondary { color: var(--text-secondary); }
-    .text-theme-muted { color: var(--text-muted); }
+    .text-theme-primary {
+      color: var(--text-primary);
+    }
+
+    .text-theme-secondary {
+      color: var(--text-secondary);
+    }
+
+    .text-theme-muted {
+      color: var(--text-muted);
+    }
 
     /* Custom Minimal Scrollbar */
-    ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
     ::-webkit-scrollbar-thumb {
       background: rgba(134, 134, 139, 0.35);
       border-radius: 9999px;
     }
+
     ::-webkit-scrollbar-thumb:hover {
       background: rgba(134, 134, 139, 0.6);
     }
@@ -167,12 +184,14 @@
       transform: translateY(18px);
       transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
     }
+
     .reveal-up.visible {
       opacity: 1;
       transform: translateY(0);
     }
   </style>
 </head>
+
 <body class="selection:bg-blue-500/20 selection:text-blue-500">
 
   <!-- 3D WebGL Liquid Titanium & Glass Background Canvas -->
@@ -183,12 +202,15 @@
        ========================================================= -->
   <header class="fixed top-4 left-0 right-0 z-50 px-4 sm:px-6 pointer-events-none">
     <div class="max-w-6xl mx-auto flex items-center justify-between">
-      
+
       <!-- Left: Brand Pill -->
-      <a href="#overview" class="pointer-events-auto liquid-glass rounded-full pl-2 pr-4 py-1.5 flex items-center gap-2.5 group">
+      <a href="#overview"
+        class="pointer-events-auto liquid-glass rounded-full pl-2 pr-4 py-1.5 flex items-center gap-2.5 group">
         <div class="relative">
-          <img src="https://avatars.githubusercontent.com/u/93951120?v=4" alt="Sushant Kumar" class="w-8 h-8 rounded-full object-cover ring-1 ring-black/10 dark:ring-white/20" />
-          <span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-black"></span>
+          <img src="https://avatars.githubusercontent.com/u/93951120?v=4" alt="Sushant Kumar"
+            class="w-8 h-8 rounded-full object-cover ring-1 ring-black/10 dark:ring-white/20" />
+          <span
+            class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-black"></span>
         </div>
         <div class="flex flex-col">
           <span class="text-xs font-semibold tracking-tight text-theme-primary leading-none">Sushant Kumar</span>
@@ -198,27 +220,39 @@
 
       <!-- Center: visionOS Segmented Navigation Bar -->
       <nav class="hidden md:flex items-center pointer-events-auto liquid-glass rounded-full p-1 text-xs font-medium">
-        <a href="#overview" class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Overview</a>
-        <a href="#experience" class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Experience (10)</a>
-        <a href="#architecture" class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Stack</a>
-        <a href="#projects" class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Projects (18)</a>
-        <a href="#case-studies" class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Case Studies</a>
-        <a href="#credentials" class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Credentials</a>
+        <a href="#overview"
+          class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Overview</a>
+        <a href="#experience"
+          class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Experience
+          (10)</a>
+        <a href="#architecture"
+          class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Stack</a>
+        <a href="#projects"
+          class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Projects
+          (18)</a>
+        <a href="#case-studies"
+          class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Case
+          Studies</a>
+        <a href="#credentials"
+          class="nav-link px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-colors">Credentials</a>
       </nav>
 
       <!-- Right: Spotlight Search (⌘K), Acoustic Toggle & Light/Dark Theme Switch -->
       <div class="pointer-events-auto flex items-center gap-2">
-        <button id="open-spotlight-btn" title="Quick Command Palette (⌘K)" class="liquid-glass rounded-full px-3 py-1.5 text-xs font-mono text-theme-secondary hover:text-theme-primary flex items-center gap-1.5">
+        <button id="open-spotlight-btn" title="Quick Command Palette (⌘K)"
+          class="liquid-glass rounded-full px-3 py-1.5 text-xs font-mono text-theme-secondary hover:text-theme-primary flex items-center gap-1.5">
           <i class="ri-command-line text-sm"></i>
           <span class="hidden sm:inline">Search</span>
           <kbd class="text-[10px] px-1.5 py-0.5 rounded bg-black/5 dark:bg-white/10 text-theme-muted">⌘K</kbd>
         </button>
 
-        <button id="sound-toggle-btn" title="Toggle Subtle Apple UI Acoustics" class="liquid-glass rounded-full w-9 h-9 flex items-center justify-center text-theme-secondary hover:text-theme-primary">
+        <button id="sound-toggle-btn" title="Toggle Subtle Apple UI Acoustics"
+          class="liquid-glass rounded-full w-9 h-9 flex items-center justify-center text-theme-secondary hover:text-theme-primary">
           <i id="sound-icon" class="ri-volume-mute-line text-base"></i>
         </button>
 
-        <button id="theme-toggle-btn" title="Switch Light / Dark Appearance" class="liquid-glass rounded-full px-3 py-1.5 flex items-center gap-1.5 text-xs font-medium text-theme-primary">
+        <button id="theme-toggle-btn" title="Switch Light / Dark Appearance"
+          class="liquid-glass rounded-full px-3 py-1.5 flex items-center gap-1.5 text-xs font-medium text-theme-primary">
           <i class="ri-sun-line text-amber-500 dark:hidden text-sm"></i>
           <i class="ri-moon-clear-line text-blue-400 hidden dark:inline text-sm"></i>
           <span id="theme-label" class="hidden sm:inline">Dark</span>
@@ -237,14 +271,15 @@
          1. EXECUTIVE HERO & BENTO TELEMETRY SUMMARY
          ======================================================= -->
     <section id="overview" class="space-y-6">
-      
+
       <!-- Main Hero Liquid Glass Window -->
       <div class="liquid-glass rounded-[32px] p-7 sm:p-11 reveal-up">
         <div class="grid lg:grid-cols-12 gap-8 items-center">
-          
+
           <!-- Left 8 Cols: Executive Narrative -->
           <div class="lg:col-span-8 space-y-5">
-            <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full liquid-pill text-xs font-medium">
+            <div
+              class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full liquid-pill text-xs font-medium">
               <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
               <span>Data Engineer @ Euler Motors</span>
               <span class="text-theme-muted">•</span>
@@ -256,39 +291,58 @@
                 High-throughput data engineering &amp; frontier AI evaluation.
               </h1>
               <p class="text-sm sm:text-base lg:text-lg text-theme-secondary leading-relaxed max-w-2xl font-normal">
-                I’m <strong class="text-theme-primary font-semibold">Sushant Kumar</strong> (<span class="font-mono text-sm">@07Sushant</span>)—a Computer Science engineer, Data &amp; Backend Architect, and Multimodal AI Evaluation Specialist. I manage <strong class="text-theme-primary font-medium">15+ real-time Apache Flink &amp; Spark pipelines (100K+ events/sec)</strong> at <strong class="text-theme-primary">Euler Motors</strong>, while driving frontier RLHF, STEM/Biology, video, audio, and multimodal image evaluation across <strong class="text-theme-primary">Handshake AI (Meta Muse Hatch)</strong>, <strong class="text-theme-primary">Deccan AI (Google Gemini)</strong>, <strong class="text-theme-primary">RemoExperts (Abaka.ai &amp; CreativeTrace)</strong>, <strong class="text-theme-primary">RWS (Project Callisto)</strong>, <strong class="text-theme-primary">Shift</strong>, and <strong class="text-theme-primary">Outlier AI</strong>.
+                I’m <strong class="text-theme-primary font-semibold">Sushant Kumar</strong> (<span
+                  class="font-mono text-sm">@07Sushant</span>)—a Computer Science engineer, Data &amp; Backend
+                Architect, and Multimodal AI Evaluation Specialist. I manage <strong
+                  class="text-theme-primary font-medium">15+ real-time Apache Flink &amp; Spark pipelines (100K+
+                  events/sec)</strong> at <strong class="text-theme-primary">Euler Motors</strong>, while driving
+                frontier RLHF, STEM/Biology, video, audio, and multimodal image evaluation across <strong
+                  class="text-theme-primary">Handshake AI (Meta Muse Hatch)</strong>, <strong
+                  class="text-theme-primary">Deccan AI (Google Gemini)</strong>, <strong
+                  class="text-theme-primary">RemoExperts (Abaka.ai &amp; CreativeTrace)</strong>, <strong
+                  class="text-theme-primary">RWS (Project Callisto)</strong>, <strong
+                  class="text-theme-primary">Shift</strong>, and <strong class="text-theme-primary">Outlier AI</strong>.
               </p>
             </div>
 
             <!-- Action Bar -->
             <div class="flex flex-wrap items-center gap-2.5 pt-1">
-              <a href="#experience" class="px-5 py-2.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black text-xs sm:text-sm font-semibold tracking-tight hover:opacity-90 transition-opacity flex items-center gap-2 shadow-sm">
+              <a href="#experience"
+                class="px-5 py-2.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black text-xs sm:text-sm font-semibold tracking-tight hover:opacity-90 transition-opacity flex items-center gap-2 shadow-sm">
                 <span>View All 10 Companies &amp; Roles</span>
                 <i class="ri-arrow-down-line"></i>
               </a>
-              <a href="#projects" class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
+              <a href="#projects"
+                class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
                 <i class="ri-Apps-2-line text-blue-500 text-base"></i>
                 <span>18 Engineered Systems</span>
               </a>
-              <a href="https://www.youtube.com/playlist?list=PLb9jiU_he1Dz9sdCUxZ7dR-DytVDHMjSy" target="_blank" rel="noopener" class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
+              <a href="https://www.youtube.com/playlist?list=PLb9jiU_he1Dz9sdCUxZ7dR-DytVDHMjSy" target="_blank"
+                rel="noopener"
+                class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
                 <i class="ri-youtube-fill text-red-500 text-base"></i>
                 <span>YouTube Demos (63+ Videos)</span>
               </a>
-              <a href="https://calendly.com/07Sushant/30min" target="_blank" rel="noopener" class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
+              <a href="https://calendly.com/07Sushant/30min" target="_blank" rel="noopener"
+                class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
                 <i class="ri-calendar-line text-emerald-500 text-base"></i>
                 <span>Book 1:1 Call</span>
               </a>
             </div>
 
             <!-- Direct Verified Links -->
-            <div class="pt-3 border-t border-black/5 dark:border-white/10 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-theme-secondary">
-              <a href="https://github.com/07Sushant" target="_blank" rel="noopener" class="hover:text-theme-primary flex items-center gap-1.5">
+            <div
+              class="pt-3 border-t border-black/5 dark:border-white/10 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-theme-secondary">
+              <a href="https://github.com/07Sushant" target="_blank" rel="noopener"
+                class="hover:text-theme-primary flex items-center gap-1.5">
                 <i class="ri-github-fill text-sm"></i> github.com/07Sushant (78 Repos)
               </a>
-              <a href="https://www.linkedin.com/in/07sushant/" target="_blank" rel="noopener" class="hover:text-theme-primary flex items-center gap-1.5">
+              <a href="https://www.linkedin.com/in/07sushant/" target="_blank" rel="noopener"
+                class="hover:text-theme-primary flex items-center gap-1.5">
                 <i class="ri-linkedin-box-fill text-blue-500 text-sm"></i> linkedin.com/in/07sushant
               </a>
-              <a href="https://sushant.enally.in/" target="_blank" rel="noopener" class="hover:text-theme-primary flex items-center gap-1.5">
+              <a href="https://sushant.enally.in/" target="_blank" rel="noopener"
+                class="hover:text-theme-primary flex items-center gap-1.5">
                 <i class="ri-global-line text-emerald-500 text-sm"></i> sushant.enally.in
               </a>
               <a href="mailto:sushantkumarkohima@gmail.com" class="hover:text-theme-primary flex items-center gap-1.5">
@@ -304,11 +358,13 @@
           <div class="lg:col-span-4">
             <div class="liquid-glass rounded-3xl p-6 space-y-5 border border-black/10 dark:border-white/15">
               <div class="flex items-center gap-4">
-                <img src="https://avatars.githubusercontent.com/u/93951120?v=4" alt="Sushant Kumar" class="w-16 h-16 rounded-2xl object-cover shadow-md border border-white/20" />
+                <img src="https://avatars.githubusercontent.com/u/93951120?v=4" alt="Sushant Kumar"
+                  class="w-16 h-16 rounded-2xl object-cover shadow-md border border-white/20" />
                 <div>
                   <div class="text-base font-bold text-theme-primary">Sushant Kumar</div>
                   <div class="text-xs text-theme-secondary">B.Tech CSE @ LPU (CGPA: 8.14)</div>
-                  <div class="text-[11px] font-mono text-blue-600 dark:text-blue-400 mt-0.5">New Delhi / Punjab, India</div>
+                  <div class="text-[11px] font-mono text-blue-600 dark:text-blue-400 mt-0.5">New Delhi / Punjab, India
+                  </div>
                 </div>
               </div>
 
@@ -319,24 +375,30 @@
                 </div>
                 <div class="flex items-center justify-between">
                   <span class="text-theme-muted">Frontier Models Evaluated</span>
-                  <span class="font-mono font-semibold text-blue-600 dark:text-blue-400">Gemini &amp; Meta Muse Hatch</span>
+                  <span class="font-mono font-semibold text-blue-600 dark:text-blue-400">Gemini &amp; Meta Muse
+                    Hatch</span>
                 </div>
                 <div class="flex items-center justify-between">
                   <span class="text-theme-muted">Multimodal Workflows</span>
-                  <span class="font-mono font-semibold text-purple-600 dark:text-purple-400">Abaka.ai, CreativeTrace, Callisto</span>
+                  <span class="font-mono font-semibold text-purple-600 dark:text-purple-400">Abaka.ai, CreativeTrace,
+                    Callisto</span>
                 </div>
                 <div class="flex items-center justify-between">
                   <span class="text-theme-muted">InfraScan LNN+XGBoost</span>
-                  <span class="font-mono font-semibold text-emerald-600 dark:text-emerald-400">26% &rarr; 90.86% Acc</span>
+                  <span class="font-mono font-semibold text-emerald-600 dark:text-emerald-400">26% &rarr; 90.86%
+                    Acc</span>
                 </div>
                 <div class="flex items-center justify-between">
                   <span class="text-theme-muted">Amex CFPB Benchmark</span>
-                  <span class="font-mono font-semibold text-amber-600 dark:text-amber-400">196K+ Rows (L1 Shortlist)</span>
+                  <span class="font-mono font-semibold text-amber-600 dark:text-amber-400">196K+ Rows (L1
+                    Shortlist)</span>
                 </div>
               </div>
 
-              <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/5 text-[11px] text-theme-secondary">
-                <span class="font-semibold text-theme-primary">Dual Specialization:</span> Distributed Big Data Engineering (Flink/Spark/Kafka/Druid/Go) + Multimodal &amp; STEM RLHF Evaluation.
+              <div
+                class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/5 text-[11px] text-theme-secondary">
+                <span class="font-semibold text-theme-primary">Dual Specialization:</span> Distributed Big Data
+                Engineering (Flink/Spark/Kafka/Druid/Go) + Multimodal &amp; STEM RLHF Evaluation.
               </div>
             </div>
           </div>
@@ -346,41 +408,59 @@
 
       <!-- Brand Logo Marquee Bar (All 10 Companies & Ecosystem Partners) -->
       <div class="liquid-glass rounded-3xl p-4 sm:px-8 sm:py-5 reveal-up">
-        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <span class="text-[11px] font-mono uppercase tracking-widest text-theme-muted shrink-0">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+
+          <span
+            class="text-[11px] font-mono uppercase tracking-widest text-theme-muted shrink-0 text-center sm:text-left">
             Organizations &amp; Model Ecosystems
           </span>
-          <div class="flex flex-wrap items-center justify-center sm:justify-end gap-2.5 text-xs font-medium">
+
+          <div class="flex flex-wrap items-center justify-center sm:justify-end gap-2.5 text-xs font-medium flex-1">
+
+            <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
+              <i class="ri-charging-pile-2-fill text-cyan-500"></i> Mercor.io
+            </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-charging-pile-2-fill text-cyan-500"></i> Euler Motors
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-shake-hands-fill text-amber-500"></i> Handshake AI (Meta Muse Hatch)
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-image-edit-fill text-purple-500"></i> RemoExperts (Abaka.ai &amp; CreativeTrace)
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-vidicon-2-fill text-rose-500"></i> Shift
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-global-fill text-blue-500"></i> RWS (Project Callisto)
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-google-fill text-sky-500"></i> Deccan AI (Google Gemini)
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-flask-fill text-emerald-500"></i> Outlier AI (STEM/Biology)
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-compass-3-fill text-indigo-500"></i> Perplexity AI
             </span>
+
             <span class="liquid-pill px-3 py-1.5 rounded-full flex items-center gap-1.5">
               <i class="ri-price-tag-3-fill text-orange-500"></i> Labelbox &amp; Enally.in
             </span>
+
           </div>
         </div>
       </div>
+
 
     </section>
 
@@ -390,22 +470,28 @@
     <section id="experience" class="space-y-8 reveal-up">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
         <div>
-          <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Complete Career &amp; Consulting Record</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Industry, Part-Time &amp; Freelance Experience</h2>
+          <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Complete Career &amp;
+            Consulting Record</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Industry, Part-Time &amp;
+            Freelance Experience</h2>
         </div>
 
         <!-- Apple Segmented Filter for Experience Categories -->
         <div class="liquid-glass rounded-full p-1 inline-flex flex-wrap gap-1 text-xs font-medium" id="exp-filter-bar">
-          <button data-exp-filter="all" class="exp-tab px-3.5 py-1.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black font-semibold transition-all">
-            All Roles (10)
+          <button data-exp-filter="all"
+            class="exp-tab px-3.5 py-1.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black font-semibold transition-all">
+            All Roles (11)
           </button>
-          <button data-exp-filter="freelance-ai" class="exp-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">
+          <button data-exp-filter="freelance-ai"
+            class="exp-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">
             Part-Time &amp; Freelance AI Evaluation (8)
           </button>
-          <button data-exp-filter="data-eng" class="exp-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">
+          <button data-exp-filter="data-eng"
+            class="exp-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">
             Data &amp; Cloud Engineering (1)
           </button>
-          <button data-exp-filter="leadership" class="exp-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">
+          <button data-exp-filter="leadership"
+            class="exp-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">
             Campus &amp; Product Evangelism (1)
           </button>
         </div>
@@ -420,16 +506,19 @@
          ======================================================= -->
     <section id="architecture" class="space-y-8 reveal-up">
       <div>
-        <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Technical &amp; Evaluation Capabilities</p>
-        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Omni-Stack &amp; AI Evaluation Matrix</h2>
+        <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Technical &amp;
+          Evaluation Capabilities</p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Omni-Stack &amp; AI Evaluation
+          Matrix</h2>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-        
+
         <!-- Card 1: Multimodal AI Evaluation & RLHF -->
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-6 space-y-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center">
+            <div
+              class="w-9 h-9 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center">
               <i class="ri-sparkling-2-line text-lg"></i>
             </div>
             <h3 class="font-bold text-base text-theme-primary">RLHF, Multimodal &amp; LLM Evaluation</h3>
@@ -453,7 +542,8 @@
         <!-- Card 2: Streaming, Big Data & Lakehouse -->
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-6 space-y-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+            <div
+              class="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
               <i class="ri-database-2-line text-lg"></i>
             </div>
             <h3 class="font-bold text-base text-theme-primary">Streaming, Lakehouse &amp; DBs</h3>
@@ -476,7 +566,8 @@
         <!-- Card 3: Languages & Core CS -->
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-6 space-y-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+            <div
+              class="w-9 h-9 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center">
               <i class="ri-code-s-slash-line text-lg"></i>
             </div>
             <h3 class="font-bold text-base text-theme-primary">Languages &amp; Core Computer Science</h3>
@@ -500,7 +591,8 @@
         <!-- Card 4: Deep Learning, Vision & AI Tools -->
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-6 space-y-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center">
+            <div
+              class="w-9 h-9 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center">
               <i class="ri-brain-line text-lg"></i>
             </div>
             <h3 class="font-bold text-base text-theme-primary">Deep Learning, CV &amp; AI Platforms</h3>
@@ -522,7 +614,8 @@
         <!-- Card 5: Distributed Backend & Microservices -->
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-6 space-y-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+            <div
+              class="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
               <i class="ri-server-line text-lg"></i>
             </div>
             <h3 class="font-bold text-base text-theme-primary">Backend, APIs &amp; Web Systems</h3>
@@ -544,7 +637,8 @@
         <!-- Card 6: Cloud, DevOps & Observability -->
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-6 space-y-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center">
+            <div
+              class="w-9 h-9 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center">
               <i class="ri-cloud-line text-lg"></i>
             </div>
             <h3 class="font-bold text-base text-theme-primary">Cloud, Observability &amp; Analytics</h3>
@@ -570,18 +664,33 @@
     <section id="projects" class="space-y-8 reveal-up">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
         <div>
-          <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">System Archive &amp; Video Walkthroughs</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Featured Engineering Projects</h2>
+          <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">System Archive &amp;
+            Video Walkthroughs</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Featured Engineering
+            Projects</h2>
         </div>
 
         <!-- Apple Segmented Filter Bar -->
-        <div class="liquid-glass rounded-full p-1 inline-flex flex-wrap gap-1 text-xs font-medium" id="project-filter-bar">
-          <button data-filter="all" class="proj-tab px-3.5 py-1.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black font-semibold transition-all">All (18)</button>
-          <button data-filter="genai" class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">GenAI &amp; Agents</button>
-          <button data-filter="vision" class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Vision &amp; Geo</button>
-          <button data-filter="data" class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Data &amp; FinTech</button>
-          <button data-filter="bio" class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Bio &amp; Silicon</button>
-          <button data-filter="fullstack" class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Full-Stack &amp; IoT</button>
+        <div class="liquid-glass rounded-full p-1 inline-flex flex-wrap gap-1 text-xs font-medium"
+          id="project-filter-bar">
+          <button data-filter="all"
+            class="proj-tab px-3.5 py-1.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black font-semibold transition-all">All
+            (18)</button>
+          <button data-filter="genai"
+            class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">GenAI
+            &amp; Agents</button>
+          <button data-filter="vision"
+            class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Vision
+            &amp; Geo</button>
+          <button data-filter="data"
+            class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Data
+            &amp; FinTech</button>
+          <button data-filter="bio"
+            class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Bio
+            &amp; Silicon</button>
+          <button data-filter="fullstack"
+            class="proj-tab px-3.5 py-1.5 rounded-full text-theme-secondary hover:text-theme-primary transition-all">Full-Stack
+            &amp; IoT</button>
         </div>
       </div>
 
@@ -594,35 +703,46 @@
          ======================================================= -->
     <section id="case-studies" class="space-y-8 reveal-up">
       <div>
-        <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Research &amp; Analytical Benchmarks</p>
+        <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Research &amp;
+          Analytical Benchmarks</p>
         <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Flagship Case Studies</h2>
       </div>
 
       <div class="grid lg:grid-cols-3 gap-5">
-        
+
         <!-- Case Study 1: American Express -->
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-7 flex flex-col justify-between space-y-5">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">Shortlisted for Amex L1 Interview</span>
+              <span
+                class="px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">Shortlisted
+                for Amex L1 Interview</span>
               <i class="ri-bank-card-line text-xl text-blue-500"></i>
             </div>
             <h3 class="text-xl font-bold text-theme-primary">American Express — CFPB Complaint Intelligence</h3>
             <p class="text-xs sm:text-sm text-theme-secondary leading-relaxed">
-              Analyzed <strong class="text-theme-primary">196,000+ CFPB consumer complaints across 9 major card issuers</strong> to benchmark operational and customer-risk patterns across product, issue, and response timeliness.
+              Analyzed <strong class="text-theme-primary">196,000+ CFPB consumer complaints across 9 major card
+                issuers</strong> to benchmark operational and customer-risk patterns across product, issue, and response
+              timeliness.
             </p>
             <div class="grid grid-cols-2 gap-3 pt-2">
-              <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+              <div
+                class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
                 <div class="text-xl font-bold font-mono text-theme-primary">61.3%</div>
-                <div class="text-[11px] text-theme-muted mt-0.5">Industry prepaid-card complaints attributed to Amex</div>
+                <div class="text-[11px] text-theme-muted mt-0.5">Industry prepaid-card complaints attributed to Amex
+                </div>
               </div>
-              <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+              <div
+                class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
                 <div class="text-xl font-bold font-mono text-blue-600 dark:text-blue-400">9.3%</div>
-                <div class="text-[11px] text-theme-muted mt-0.5">Amex credit-card complaints tied to promo/ad terms</div>
+                <div class="text-[11px] text-theme-muted mt-0.5">Amex credit-card complaints tied to promo/ad terms
+                </div>
               </div>
             </div>
           </div>
-          <a href="https://github.com/07Sushant/American-Express-L1-Interview---Assignment---Shortlisted-" target="_blank" rel="noopener" class="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1 pt-2">
+          <a href="https://github.com/07Sushant/American-Express-L1-Interview---Assignment---Shortlisted-"
+            target="_blank" rel="noopener"
+            class="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1 pt-2">
             <span>Read Full Case Study Repository</span>
             <i class="ri-arrow-right-up-line"></i>
           </a>
@@ -632,20 +752,26 @@
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-7 flex flex-col justify-between space-y-5">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">Hardware AI Architecture</span>
+              <span
+                class="px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">Hardware
+                AI Architecture</span>
               <i class="ri-cpu-line text-xl text-purple-500"></i>
             </div>
             <h3 class="text-xl font-bold text-theme-primary">Self-Reconfiguring Hybrid Analog-Digital AI Chip</h3>
             <p class="text-xs sm:text-sm text-theme-secondary leading-relaxed">
-              Investigates dynamic silicon adaptation during deep learning training by combining <strong class="text-theme-primary">FPGA reconfigurable blocks, Memristor crossbars, and ML control loops</strong> to eliminate static power bottlenecks.
+              Investigates dynamic silicon adaptation during deep learning training by combining <strong
+                class="text-theme-primary">FPGA reconfigurable blocks, Memristor crossbars, and ML control
+                loops</strong> to eliminate static power bottlenecks.
             </p>
-            <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10 text-xs text-theme-secondary space-y-1 font-mono">
+            <div
+              class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10 text-xs text-theme-secondary space-y-1 font-mono">
               <div>• Architecture Design &amp; Theoretical Modeling</div>
               <div>• Analog-Digital Hybrid Signal Simulation</div>
               <div>• Power &amp; Compute Optimization Strategy</div>
             </div>
           </div>
-          <a href="https://sushant.enally.in/case-studies.php" target="_blank" rel="noopener" class="text-xs font-semibold text-purple-600 dark:text-purple-400 hover:underline flex items-center gap-1 pt-2">
+          <a href="https://sushant.enally.in/case-studies.php" target="_blank" rel="noopener"
+            class="text-xs font-semibold text-purple-600 dark:text-purple-400 hover:underline flex items-center gap-1 pt-2">
             <span>Explore Hardware Specification</span>
             <i class="ri-arrow-right-up-line"></i>
           </a>
@@ -655,19 +781,28 @@
         <div class="liquid-glass liquid-card-interactive rounded-3xl p-7 flex flex-col justify-between space-y-5">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">95.0% Tumor Segmentation</span>
+              <span
+                class="px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">95.0%
+                Tumor Segmentation</span>
               <i class="ri-heart-pulse-line text-xl text-emerald-500"></i>
             </div>
             <h3 class="text-xl font-bold text-theme-primary">BrainScan AI — Clinical MRI Segmentation</h3>
             <p class="text-xs sm:text-sm text-theme-secondary leading-relaxed">
-              Automated MRI brain tumor segmentation pipeline built with <strong class="text-theme-primary">Python, TensorFlow, EfficientNet, and Flask</strong>, achieving 95% validation accuracy on clinical neuroimaging datasets.
+              Automated MRI brain tumor segmentation pipeline built with <strong class="text-theme-primary">Python,
+                TensorFlow, EfficientNet, and Flask</strong>, achieving 95% validation accuracy on clinical neuroimaging
+              datasets.
             </p>
-            <div class="p-3.5 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10 text-xs text-theme-secondary italic">
-              “Outstanding work on the BrainScan AI project. Sushant demonstrated exceptional skills in deep learning and medical image processing.”
-              <div class="not-italic font-semibold text-theme-primary mt-1">— Arjun Sharma, AI Research Lead @ TechVision Labs</div>
+            <div
+              class="p-3.5 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10 text-xs text-theme-secondary italic">
+              “Outstanding work on the BrainScan AI project. Sushant demonstrated exceptional skills in deep learning
+              and medical image processing.”
+              <div class="not-italic font-semibold text-theme-primary mt-1">— Arjun Sharma, AI Research Lead @
+                TechVision Labs</div>
             </div>
           </div>
-          <a href="https://github.com/07Sushant/dump/blob/main/BrainScan%20AI_%20Revolutionizing%20Tumor%20Detection.pdf" target="_blank" rel="noopener" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1 pt-2">
+          <a href="https://github.com/07Sushant/dump/blob/main/BrainScan%20AI_%20Revolutionizing%20Tumor%20Detection.pdf"
+            target="_blank" rel="noopener"
+            class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1 pt-2">
             <span>Download Technical Paper (PDF)</span>
             <i class="ri-arrow-right-up-line"></i>
           </a>
@@ -681,19 +816,25 @@
          ======================================================= -->
     <section id="credentials" class="space-y-10 reveal-up">
       <div>
-        <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Verified Qualifications</p>
-        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Certifications, Education &amp; Competitive Coding</h2>
+        <p class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400">Verified Qualifications
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-theme-primary mt-1">Certifications, Education
+          &amp; Competitive Coding</h2>
       </div>
 
       <!-- 6 Verified Certifications Grid -->
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
         <div class="liquid-glass liquid-card-interactive rounded-2xl p-5 flex flex-col justify-between space-y-3">
           <div>
-            <div class="text-[11px] font-mono text-blue-600 dark:text-blue-400">Oracle Cloud Infrastructure • July 2024</div>
+            <div class="text-[11px] font-mono text-blue-600 dark:text-blue-400">Oracle Cloud Infrastructure • July 2024
+            </div>
             <h3 class="font-bold text-base text-theme-primary mt-1">OCI Generative AI Certified Professional</h3>
-            <p class="text-xs text-theme-secondary mt-1">Validated expertise in deploying and managing Generative AI &amp; Oracle Database systems.</p>
+            <p class="text-xs text-theme-secondary mt-1">Validated expertise in deploying and managing Generative AI
+              &amp; Oracle Database systems.</p>
           </div>
-          <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=39A18018EB9CA70A5DF323C28CD0B9810A8CA6FD89E5E072CE6EBC8507FE86EC" target="_blank" rel="noopener" class="text-xs font-medium text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1">
+          <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=39A18018EB9CA70A5DF323C28CD0B9810A8CA6FD89E5E072CE6EBC8507FE86EC"
+            target="_blank" rel="noopener"
+            class="text-xs font-medium text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1">
             <i class="ri-verified-badge-line"></i> Verify Oracle Credential &rarr;
           </a>
         </div>
@@ -702,7 +843,8 @@
           <div>
             <div class="text-[11px] font-mono text-purple-600 dark:text-purple-400">Google Cloud • Dec 2024</div>
             <h3 class="font-bold text-base text-theme-primary mt-1">Google Cloud Arcade — Diamond Level</h3>
-            <p class="text-xs text-theme-secondary mt-1">Completed 40+ hands-on labs across BigQuery, App Engine, Cloud Storage, Vertex AI, and CI/CD.</p>
+            <p class="text-xs text-theme-secondary mt-1">Completed 40+ hands-on labs across BigQuery, App Engine, Cloud
+              Storage, Vertex AI, and CI/CD.</p>
           </div>
           <span class="text-xs font-mono text-theme-muted">Diamond Tier Recognition</span>
         </div>
@@ -711,9 +853,12 @@
           <div>
             <div class="text-[11px] font-mono text-emerald-600 dark:text-emerald-400">ISRO / IIRS • Jan 2024</div>
             <h3 class="font-bold text-base text-theme-primary mt-1">Geo Computation &amp; Geo-Web Services</h3>
-            <p class="text-xs text-theme-secondary mt-1">Spatial data analysis, remote sensing, and satellite imagery processing for geo-web systems.</p>
+            <p class="text-xs text-theme-secondary mt-1">Spatial data analysis, remote sensing, and satellite imagery
+              processing for geo-web systems.</p>
           </div>
-          <a href="https://certificate.iirs.gov.in/checkstatus.php?uid=c8cd37b1ba0c066100509a41cd218803&enm=20231282231236" target="_blank" rel="noopener" class="text-xs font-medium text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1">
+          <a href="https://certificate.iirs.gov.in/checkstatus.php?uid=c8cd37b1ba0c066100509a41cd218803&enm=20231282231236"
+            target="_blank" rel="noopener"
+            class="text-xs font-medium text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1">
             <i class="ri-verified-badge-line"></i> Verify ISRO Credential &rarr;
           </a>
         </div>
@@ -722,9 +867,12 @@
           <div>
             <div class="text-[11px] font-mono text-amber-600 dark:text-amber-400">NPTEL (IIT Kharagpur) • Nov 2024</div>
             <h3 class="font-bold text-base text-theme-primary mt-1">Cloud Computing (NOC Certified)</h3>
-            <p class="text-xs text-theme-secondary mt-1">Cloud service models, virtualization, distributed systems, and cloud security architecture.</p>
+            <p class="text-xs text-theme-secondary mt-1">Cloud service models, virtualization, distributed systems, and
+              cloud security architecture.</p>
           </div>
-          <a href="https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL24CS118S167020274904432745" target="_blank" rel="noopener" class="text-xs font-medium text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1">
+          <a href="https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL24CS118S167020274904432745" target="_blank"
+            rel="noopener"
+            class="text-xs font-medium text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1">
             <i class="ri-verified-badge-line"></i> Verify IIT Kharagpur Credential &rarr;
           </a>
         </div>
@@ -733,7 +881,8 @@
           <div>
             <div class="text-[11px] font-mono text-rose-600 dark:text-rose-400">DeepLearning.AI • 2024</div>
             <h3 class="font-bold text-base text-theme-primary mt-1">Generative AI, LLMs &amp; Prompt Engineering</h3>
-            <p class="text-xs text-theme-secondary mt-1">Transformer architectures, instruction tuning, RLHF, and enterprise generative AI workflows.</p>
+            <p class="text-xs text-theme-secondary mt-1">Transformer architectures, instruction tuning, RLHF, and
+              enterprise generative AI workflows.</p>
           </div>
           <span class="text-xs font-mono text-theme-muted">Verified Credential</span>
         </div>
@@ -742,7 +891,8 @@
           <div>
             <div class="text-[11px] font-mono text-sky-600 dark:text-sky-400">Coursera &amp; IBM • 2023–2024</div>
             <h3 class="font-bold text-base text-theme-primary mt-1">Computer Networking &amp; Operating Systems</h3>
-            <p class="text-xs text-theme-secondary mt-1">TCP/IP protocol suites, network security, process scheduling, and Linux system administration.</p>
+            <p class="text-xs text-theme-secondary mt-1">TCP/IP protocol suites, network security, process scheduling,
+              and Linux system administration.</p>
           </div>
           <span class="text-xs font-mono text-theme-muted">Verified Credentials</span>
         </div>
@@ -750,7 +900,7 @@
 
       <!-- Education, GeeksforGeeks Stats & Endorsements Bento Split -->
       <div class="grid lg:grid-cols-12 gap-5">
-        
+
         <!-- Academic Background (6 Cols) -->
         <div class="lg:col-span-6 liquid-glass rounded-3xl p-6 sm:p-8 space-y-5">
           <div class="flex items-center justify-between">
@@ -758,25 +908,30 @@
             <span class="text-xs font-mono text-theme-muted">CS + Biology/Math</span>
           </div>
           <div class="space-y-3.5">
-            <div class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+            <div
+              class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
               <div class="flex items-center justify-between text-xs font-mono text-blue-600 dark:text-blue-400">
                 <span>Sept 2022 – May 2026</span>
                 <span>CGPA: 8.14</span>
               </div>
-              <div class="font-bold text-theme-primary text-sm sm:text-base mt-1">B.Tech in Computer Science and Engineering</div>
+              <div class="font-bold text-theme-primary text-sm sm:text-base mt-1">B.Tech in Computer Science and
+                Engineering</div>
               <div class="text-xs text-theme-secondary">Lovely Professional University (LPU) • Punjab, India</div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+            <div
+              class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
               <div class="flex items-center justify-between text-xs font-mono text-emerald-600 dark:text-emerald-400">
                 <span>Intermediate (Class XII)</span>
                 <span>72.40%</span>
               </div>
-              <div class="font-bold text-theme-primary text-sm sm:text-base mt-1">Mathematics + Biology (Dual STEM Track)</div>
+              <div class="font-bold text-theme-primary text-sm sm:text-base mt-1">Mathematics + Biology (Dual STEM
+                Track)</div>
               <div class="text-xs text-theme-secondary">Mount Sinai Higher Secondary School • Kohima, Nagaland</div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+            <div
+              class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
               <div class="flex items-center justify-between text-xs font-mono text-purple-600 dark:text-purple-400">
                 <span>Matriculation (Class X)</span>
                 <span>84.00%</span>
@@ -789,7 +944,7 @@
 
         <!-- Competitive Programming & Testimonials (6 Cols) -->
         <div class="lg:col-span-6 space-y-5">
-          
+
           <!-- GeeksforGeeks & Coding Telemetry -->
           <div class="liquid-glass rounded-3xl p-6 space-y-4">
             <div class="flex items-center justify-between">
@@ -797,29 +952,36 @@
                 <h3 class="text-lg font-bold text-theme-primary">Competitive Programming (@itsushant)</h3>
                 <p class="text-xs text-theme-secondary">GeeksforGeeks, LeetCode &amp; GitHub Quickdraw</p>
               </div>
-              <span class="liquid-pill px-3 py-1 rounded-full text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-400">LPU Rank #408</span>
+              <span
+                class="liquid-pill px-3 py-1 rounded-full text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-400">LPU
+                Rank #408</span>
             </div>
             <div class="grid grid-cols-4 gap-2.5 text-center font-mono">
-              <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+              <div
+                class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
                 <div class="text-lg font-bold text-theme-primary">484</div>
                 <div class="text-[10px] text-theme-muted">Coding Score</div>
               </div>
-              <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+              <div
+                class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
                 <div class="text-lg font-bold text-emerald-600 dark:text-emerald-400">144+</div>
                 <div class="text-[10px] text-theme-muted">Problems</div>
               </div>
-              <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+              <div
+                class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
                 <div class="text-lg font-bold text-blue-600 dark:text-blue-400">50</div>
                 <div class="text-[10px] text-theme-muted">Active Streak</div>
               </div>
-              <div class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+              <div
+                class="p-3 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
                 <div class="text-lg font-bold text-amber-600 dark:text-amber-400">1,351</div>
                 <div class="text-[10px] text-theme-muted">Max Streak</div>
               </div>
             </div>
             <div class="text-xs font-mono text-theme-muted flex items-center justify-between">
               <span>Breakdown: 22 Hard • 65 Medium • 48 Easy</span>
-              <a href="https://sushant.enally.in/coding-profiles.php" target="_blank" rel="noopener" class="text-blue-600 dark:text-blue-400 hover:underline">View Profiles &rarr;</a>
+              <a href="https://sushant.enally.in/coding-profiles.php" target="_blank" rel="noopener"
+                class="text-blue-600 dark:text-blue-400 hover:underline">View Profiles &rarr;</a>
             </div>
           </div>
 
@@ -827,12 +989,17 @@
           <div class="liquid-glass rounded-3xl p-6 space-y-3">
             <h3 class="text-lg font-bold text-theme-primary">Engineering Endorsements</h3>
             <div class="space-y-2.5 text-xs text-theme-secondary">
-              <div class="p-3.5 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
-                “A brilliant mind in machine learning. His work on <strong class="text-theme-primary">VideoGPT</strong> showcases innovative thinking and technical excellence.”
+              <div
+                class="p-3.5 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+                “A brilliant mind in machine learning. His work on <strong class="text-theme-primary">VideoGPT</strong>
+                showcases innovative thinking and technical excellence.”
                 <div class="font-semibold text-theme-primary mt-1">— Priya Patel, Senior ML Engineer @ InnovateAI</div>
               </div>
-              <div class="p-3.5 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
-                “Sushant has a unique ability to transform complex data problems into elegant solutions. His contributions to our <strong class="text-theme-primary">Mausam</strong> weather forecasting system were invaluable.”
+              <div
+                class="p-3.5 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10">
+                “Sushant has a unique ability to transform complex data problems into elegant solutions. His
+                contributions to our <strong class="text-theme-primary">Mausam</strong> weather forecasting system were
+                invaluable.”
                 <div class="font-semibold text-theme-primary mt-1">— Rahul Verma, Tech Lead @ DataMinds Solutions</div>
               </div>
             </div>
@@ -853,19 +1020,23 @@
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
             Available for Data Engineering, Backend/Cloud &amp; Frontier AI Evaluation Roles
           </div>
-          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-theme-primary">Let’s build resilient systems together.</h2>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-theme-primary">Let’s build resilient systems
+            together.</h2>
           <p class="text-xs sm:text-sm text-theme-secondary font-mono">
             sushantkumarkohima@gmail.com • sushant@enally.in • +91 7630918801 • New Delhi / Punjab, India
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3">
-          <a href="mailto:sushantkumarkohima@gmail.com" class="px-5 py-2.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity flex items-center gap-2">
+          <a href="mailto:sushantkumarkohima@gmail.com"
+            class="px-5 py-2.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-black text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity flex items-center gap-2">
             <i class="ri-mail-send-line"></i> Email Sushant
           </a>
-          <a href="https://calendly.com/07Sushant/30min" target="_blank" rel="noopener" class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
+          <a href="https://calendly.com/07Sushant/30min" target="_blank" rel="noopener"
+            class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
             <i class="ri-calendar-event-line text-blue-500"></i> Schedule 30-Min Call
           </a>
-          <a href="https://www.linkedin.com/in/07sushant/" target="_blank" rel="noopener" class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
+          <a href="https://www.linkedin.com/in/07sushant/" target="_blank" rel="noopener"
+            class="liquid-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
             <i class="ri-linkedin-box-fill text-blue-500"></i> LinkedIn
           </a>
         </div>
@@ -877,15 +1048,20 @@
   <!-- =========================================================
        PROJECT ARCHITECTURE SHEET MODAL (visionOS SHEET)
        ========================================================= -->
-  <div id="project-sheet" class="fixed inset-0 z-[90] bg-black/50 backdrop-blur-md hidden items-center justify-center p-4">
-    <div class="max-w-2xl w-full liquid-glass rounded-[32px] p-6 sm:p-9 space-y-5 relative max-h-[90vh] overflow-y-auto">
-      <button id="close-sheet-btn" class="absolute top-6 right-6 w-8 h-8 rounded-full liquid-pill flex items-center justify-center text-theme-secondary hover:text-theme-primary">
+  <div id="project-sheet"
+    class="fixed inset-0 z-[90] bg-black/50 backdrop-blur-md hidden items-center justify-center p-4">
+    <div
+      class="max-w-2xl w-full liquid-glass rounded-[32px] p-6 sm:p-9 space-y-5 relative max-h-[90vh] overflow-y-auto">
+      <button id="close-sheet-btn"
+        class="absolute top-6 right-6 w-8 h-8 rounded-full liquid-pill flex items-center justify-center text-theme-secondary hover:text-theme-primary">
         <i class="ri-close-line text-lg"></i>
       </button>
       <div id="sheet-badge" class="text-xs font-mono uppercase tracking-widest text-blue-600 dark:text-blue-400"></div>
       <h3 id="sheet-title" class="text-2xl sm:text-3xl font-bold tracking-tight text-theme-primary pr-8"></h3>
       <p id="sheet-desc" class="text-sm sm:text-base text-theme-secondary leading-relaxed"></p>
-      <div id="sheet-metrics" class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10 text-xs font-mono text-theme-primary"></div>
+      <div id="sheet-metrics"
+        class="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-black/5 dark:border-white/10 text-xs font-mono text-theme-primary">
+      </div>
       <div id="sheet-tags" class="flex flex-wrap gap-1.5 font-mono text-xs"></div>
       <div id="sheet-links" class="flex flex-wrap gap-3 pt-4 border-t border-black/5 dark:border-white/10"></div>
     </div>
@@ -894,12 +1070,17 @@
   <!-- =========================================================
        APPLE SPOTLIGHT COMMAND PALETTE (⌘K)
        ========================================================= -->
-  <div id="spotlight-modal" class="fixed inset-0 z-[95] bg-black/50 backdrop-blur-md hidden items-start justify-center pt-20 sm:pt-28 p-4">
-    <div class="max-w-xl w-full liquid-glass rounded-3xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/20">
+  <div id="spotlight-modal"
+    class="fixed inset-0 z-[95] bg-black/50 backdrop-blur-md hidden items-start justify-center pt-20 sm:pt-28 p-4">
+    <div
+      class="max-w-xl w-full liquid-glass rounded-3xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/20">
       <div class="px-5 py-4 border-b border-black/5 dark:border-white/10 flex items-center gap-3">
         <i class="ri-search-line text-lg text-theme-muted"></i>
-        <input id="spotlight-input" type="text" placeholder="Search companies (Handshake, RWS, Shift, Euler, Deccan) or projects..." class="w-full bg-transparent text-sm text-theme-primary placeholder:text-theme-muted focus:outline-none" />
-        <button id="close-spotlight-btn" class="text-xs font-mono px-2 py-0.5 rounded liquid-pill text-theme-muted">ESC</button>
+        <input id="spotlight-input" type="text"
+          placeholder="Search companies (Handshake, RWS, Shift, Euler, Deccan) or projects..."
+          class="w-full bg-transparent text-sm text-theme-primary placeholder:text-theme-muted focus:outline-none" />
+        <button id="close-spotlight-btn"
+          class="text-xs font-mono px-2 py-0.5 rounded liquid-pill text-theme-muted">ESC</button>
       </div>
       <div id="spotlight-results" class="max-h-80 overflow-y-auto p-2 space-y-1 text-xs"></div>
     </div>
@@ -913,9 +1094,43 @@
     // 1. ALL 10 COMPANIES (FROM micro1.pdf, micro1 (1).pdf, EV_Sushant.pdf & LIVE SITE)
     // ---------------------------------------------------------
     const EXPERIENCES = [
+
+      {
+        company: "Mercor",
+        role: "AI Trainer & STEM Evaluator - Expert Contractor",
+        typeBadge: "Independent Contract • Remote",
+        category: "freelance-ai",
+        period: "Oct 2026 – Present",
+        location: "Remote, India",
+        featured: true,
+        logoUrl: "https://storage.googleapis.com/echojobs.io/static/logos/mercor-com.png",
+        fallbackIcon: "ri-brain-line",
+        accentColor: "text-purple-500",
+        bgTint: "bg-purple-500/10 border-purple-500/20",
+        objective: "Contributing to AI model training and evaluation by creating original STEM problems, developing reference solutions, and assessing model-generated responses for correctness, reasoning quality, and instruction adherence.",
+        bullets: [
+          "Create original mathematical and scientific problems, tasks, and reference solutions for AI training and benchmarking.",
+          "Evaluate AI-generated responses for mathematical accuracy, scientific validity, logical consistency, and completeness.",
+          "Apply evaluation rubrics to assess reasoning quality, identify subtle errors, and verify compliance with task-specific instructions.",
+          "Develop challenging STEM evaluation tasks that test multi-step reasoning, edge cases, and problem-solving capabilities of AI models."
+        ],
+        tags: [
+          "AI Training & Evaluation",
+          "LLM Evaluation",
+          "STEM Reasoning",
+          "Mathematical Problem Solving",
+          "Scientific Validation",
+          "Rubric-Based Evaluation",
+          "Benchmarking",
+          "Prompt & Task Creation"
+        ]
+      },
+
+
+
       {
         company: "Euler Motors",
-        role: "Data Engineer Intern — Member of Technical Staff (Backend & Cloud Engineering)",
+        role: "Data Engineer Intern - Member of Technical Staff (Backend & Cloud Engineering)",
         typeBadge: "Full-Time Internship • On-Site",
         category: "data-eng",
         period: "Nov 2025 – Aug 2026 (Present)",
@@ -1708,4 +1923,5 @@
     attachSurfaceSheen();
   </script>
 </body>
+
 </html>
